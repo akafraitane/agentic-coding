@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a reproducible defect in the API or Copilot demonstration.
+title: '[Bug]: '
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets, personal data, or production logs.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Preferences API
+        - Agent fleet
+        - Instructions or prompts
+        - Skills
+        - Hooks
+        - MCP or setup
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide minimal steps, synthetic input, and the command that fails.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include concise error text, not an unfiltered log.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Node.js, VS Code, GitHub Copilot, and GitHub CLI versions as relevant.
+    validations:
+      required: true

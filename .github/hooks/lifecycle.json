@@ -1,0 +1,32 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "node scripts/hooks/pre-tool-use.mjs",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "node scripts/hooks/post-tool-use.mjs",
+        "timeout": 25
+      }
+    ],
+    "PreCompact": [
+      {
+        "type": "command",
+        "command": "node scripts/hooks/pre-compact.mjs",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node scripts/hooks/stop-verification.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

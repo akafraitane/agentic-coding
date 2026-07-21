@@ -1,0 +1,8 @@
+.copilot-tracking/
+.agents/skills/acquire-codebase-knowledge/
+.agents/skills/agent-supply-chain/
+.agents/skills/steno-mode/
+coverage/
+dist/
+node_modules/
+package-lock.json

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "sha256",
+  "source": "github/awesome-copilot",
+  "pin": "ecf0f5a9f4b014d2e0f5e3c1cec55b4e7792ed8a",
+  "files": {
+    ".agents/skills/steno-mode/SKILL.md": "e1ad17d071fc6aab7f809dc782a9c1c7d5a1d913c4b2aae2d8310057f4e3bd32",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/ARCHITECTURE.md": "3b7a958d153c037a6fc19e35e7e9792650d747491340d83ba831714b6ca02b6c",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/CONCERNS.md": "d714bef20a5ed8fee1ab5e01041abd18f1d95b93d455e82b371031a6675b6430",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/CONVENTIONS.md": "c20c1dca3226992b785229b4ba2c08caada775bd0e26a85f1185d0600b6f2a37",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/INTEGRATIONS.md": "60930c9b9aecf63e9c1c19a597bfaba6cab5f44d687e2c751cf034ffe962af25",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/STACK.md": "0faf167cb857c14f4f8fbdbebf58727440d80c275fa483dedd7a08e2ac3ebe12",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/STRUCTURE.md": "29a5a387c894135c41c74a1b3e629ece88707c0a56aa9e4153ec9682f5c0c373",
+    ".agents/skills/acquire-codebase-knowledge/assets/templates/TESTING.md": "941a0f400441660a5fb9a28f43318f4a13f1a1c79e8cfac03cdf893cd6c3db85",
+    ".agents/skills/acquire-codebase-knowledge/references/inquiry-checkpoints.md": "d06d9de9b30ebfe73a8f1034bfc1f2c4b68e45bd8425d56df8e4d48f06673dce",
+    ".agents/skills/acquire-codebase-knowledge/references/stack-detection.md": "9baaaaadbebdfd53099875a9f4920d2fcb236efe040655a2d43217a6a31a4c9f",
+    ".agents/skills/acquire-codebase-knowledge/scripts/scan.py": "193d5b9f73a71d6ecc2f39f13f33d96be49d675abe83f5857ddbdc4ae21b7bd9",
+    ".agents/skills/acquire-codebase-knowledge/SKILL.md": "4c7197a3979c08c5e0e412d4c31ce04bcbca7f5b77c22e1b8a6ed3b49a2aee29",
+    ".agents/skills/agent-supply-chain/SKILL.md": "e694273bac0aca1d9debc2282574339d9c5d90625389380668ebee9ca3fafa92"
+  }
+}
